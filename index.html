@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Course Registration Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label>First Name:</label>
+        <input type="text" placeholder="Ex: Harshitha" required />
+        <br /><br />
+
+        <label>Surname:</label>
+        <input type="text" placeholder="Ex: Harsh" required />
+        <br /><br />
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Ex: 987-887-0987" required />
+        <br /><br />
+
+        <label>Email:</label>
+        <input type="email" placeholder="Ex: harshitha@gmail.com" required />
+        <br /><br />
+
+        <label>Password:</label>
+        <input type="password" placeholder="min 5 characters" required />
+        <br /><br />
+
+        <label>Confirm Password:</label>
+        <input type="password" placeholder="min 5 characters" required />
+        <br /><br />
+
+        <label>DOB:</label>
+        <input type="date" />
+        <br /><br />
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" /> Male
+        <input type="radio" name="gender" /> Female
+        <input type="radio" name="gender" /> Custom <br /><br />
+
+        <label>Select Country:</label>
+        <select>
+          <option>India</option>
+          <option>USA</option>
+          <option>UK</option>
+          <option>Australia</option>
+        </select>
+        <br /><br />
+
+        <label>Upload Picture:</label>
+        <input type="file" />
+        <br /><br />
+      </fieldset>
+
+      <br />
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <label>Select Course:</label>
+        <select>
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+          <option>Java</option>
+        </select>
+        <br /><br />
+
+        <label>Delivery Mode:</label>
+        <input type="checkbox" /> Online <input type="checkbox" /> Offline
+        <br /><br />
+
+        <label>Comments:</label><br />
+        <textarea rows="4" cols="40"></textarea>
+        <br /><br />
+      </fieldset>
+
+      <br />
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
